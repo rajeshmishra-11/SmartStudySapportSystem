@@ -1,0 +1,82 @@
+.smart-study-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 2147483647; /* max z-index */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: white;
+}
+
+.smart-study-panel {
+  background: rgba(30, 41, 59, 1);
+  padding: 3rem;
+  border-radius: 1rem;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  max-width: 500px;
+}
+
+.smart-study-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ef4444; /* red-500 */
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+
+.smart-study-text {
+  font-size: 1.1rem;
+  color: #cbd5e1; /* slate-300 */
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.smart-study-attempt {
+  font-size: 0.9rem;
+  color: #f59e0b; /* amber-500 */
+  margin-bottom: 2rem;
+}
+
+.smart-study-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.smart-study-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.smart-study-btn-primary {
+  background: #10b981; /* emerald-500 */
+  color: white;
+}
+
+.smart-study-btn-primary:hover {
+  background: #059669; /* emerald-600 */
+}
+
+.smart-study-btn-secondary {
+  background: transparent;
+  color: #94a3b8; /* slate-400 */
+  border: 1px solid #475569; /* slate-600 */
+}
+
+.smart-study-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}

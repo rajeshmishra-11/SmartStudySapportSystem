@@ -1,0 +1,50 @@
+# Node / React Frontend
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Java / Spring Boot Backend
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE / Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Chrome Extension build artifacts
+*.crx
+*.pem
+
+# Database dumps (optional: remove if you want to include schema)
+*.sql.bak
+
+# Misc
+*.tmp
+*.bak

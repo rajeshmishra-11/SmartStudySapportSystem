@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Study Distraction Blocker",
+  "version": "1.0",
+  "description": "Blocks distractions and tracks activities during focus sessions for Smart Study Support System.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:5173/*", "http://127.0.0.1:5173/*"],
+      "js": ["sync.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
